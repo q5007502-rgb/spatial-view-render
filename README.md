@@ -10,7 +10,7 @@
 | 立面 | [底图](examples/input/urban_elevation_input.png) | [成图](examples/output/run01/urban_elevation_people.png) | 6770 × 2738 |
 | 轴测 | [底图](examples/input/urban_axonometric_input.png) | [成图](examples/output/run01/urban_axonometric_people.png) | 7000 × 4500 |
 
-三张成图来自同一轮城市白模人物表达。先做立面试图并检查脚点，再完成平面和轴测。本轮允许添加人物及接地阴影，保留原画幅、固定视图、白模材质、体块轮廓和通道。输入 Git 基线为 `8ad085cf7f5b51361a37ec57d5cb4ae50ed122a0`，Skill 正文归档自源项目工作区。
+三张成图来自同一轮城市白模人物表达。先做立面试图并检查脚点，再完成平面和轴测。本轮允许添加人物及接地阴影，保留原画幅、固定视图、白模材质、体块轮廓和通道。输入 Git 基线为 `8ad085cf7f5b51361a37ec57d5cb4ae50ed122a0`，初次归档的 Skill 正文取自源项目工作区。
 
 ## 开始使用
 
